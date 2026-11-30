@@ -1,24 +1,24 @@
 # Metrics
 
-Generated 2026-11-29 by `scripts/showcase-metrics.mjs` from GitHub and the autopilot's own log. Real numbers only; private repositories appear as a count.
+Generated 2026-11-30 by `scripts/showcase-metrics.mjs` from GitHub and the autopilot's own log. Real numbers only; private repositories appear as a count.
 
 ## Activity, last 30 days
 
-`··▂▅▂▃▄·▂·▅█▅▄▄▃▆▆▆▆▅▂·▅▃▅▄█▃·`
+`·▂▅▂▃▄·▂·▅█▅▄▄▃▆▆▆▆▅▂·▅▃▅▄█▃▂▃`
 
-**243** contributions on **24** of 30 days (commits, pull requests, issues and reviews; private contributions only when the profile shows them).
+**252** contributions on **26** of 30 days (commits, pull requests, issues and reviews; private contributions only when the profile shows them).
 
 ## Repositories
 
-19 public, 2 private under active care.
+20 public, 2 private under active care.
 
 | Repository | Tier | Stars | Commits (30 d) | CI |
 |---|---|---|---|---|
-| [capitol-street-bets](https://github.com/bernhardbrugger/capitol-street-bets) | maintenance | 0 | 51 | passing |
-| [agora](https://github.com/bernhardbrugger/agora) | active | 0 | 49 | passing |
+| [agora](https://github.com/bernhardbrugger/agora) | active | 0 | 53 | passing |
+| [capitol-street-bets](https://github.com/bernhardbrugger/capitol-street-bets) | maintenance | 0 | 52 | passing |
 | [what-reddit-is-buying](https://github.com/bernhardbrugger/what-reddit-is-buying) | maintenance | 0 | 37 | passing |
-| [vibe-coding-showcase](https://github.com/bernhardbrugger/vibe-coding-showcase) | active | 0 | 18 | passing |
-| [rem-recombinator](https://github.com/bernhardbrugger/rem-recombinator) | maintenance | 0 | 15 | passing |
+| [vibe-coding-showcase](https://github.com/bernhardbrugger/vibe-coding-showcase) | active | 0 | 19 | passing |
+| [rem-recombinator](https://github.com/bernhardbrugger/rem-recombinator) | maintenance | 0 | 17 | passing |
 | [stock-forensics](https://github.com/bernhardbrugger/stock-forensics) | maintenance | 0 | 15 | passing |
 | [claude-skill-data-transform](https://github.com/bernhardbrugger/claude-skill-data-transform) | active | 1 | 15 | passing |
 | [shardkey](https://github.com/bernhardbrugger/shardkey) | maintenance | 0 | 15 | passing |
@@ -33,19 +33,20 @@ Generated 2026-11-29 by `scripts/showcase-metrics.mjs` from GitHub and the autop
 | [awesome-agentic-coding-cli](https://github.com/bernhardbrugger/awesome-agentic-coding-cli) | maintenance | 0 | 1 | no CI |
 | [kaggle-notebooks](https://github.com/bernhardbrugger/kaggle-notebooks) | maintenance | 0 | 1 | no CI |
 | [covid-2020-analysis](https://github.com/bernhardbrugger/covid-2020-analysis) | maintenance | 0 | 1 | no CI |
+| [repo2paper](https://github.com/bernhardbrugger/repo2paper) | maintenance | 0 | 0 | no CI |
 
 ## The autopilot itself
 
-Run-log entries in the last 30 days: 150.
+Run-log entries in the last 30 days: 155.
 
 | Kind of run | Entries |
 |---|---|
-| work | 57 |
+| work | 60 |
 | interactive with the owner | 54 |
-| daily | 13 |
-| other | 11 |
+| daily | 14 |
+| other | 10 |
 | maintain | 9 |
-| scout | 5 |
-| review | 1 |
+| scout | 6 |
+| review | 2 |
 
-Human-in-the-loop: 25 decisions closed, 51 waiting (every decision the agent may not take alone goes through an inbox the owner answers by ticking or replying).
+Human-in-the-loop: 25 decisions closed, 56 waiting (every decision the agent may not take alone goes through an inbox the owner answers by ticking or replying).
