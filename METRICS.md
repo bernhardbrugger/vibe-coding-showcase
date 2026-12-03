@@ -1,12 +1,12 @@
 # Metrics
 
-Generated 2026-12-02 by `scripts/showcase-metrics.mjs` from GitHub and the autopilot's own log. Real numbers only; private repositories appear as a count.
+Generated 2026-12-03 by `scripts/showcase-metrics.mjs` from GitHub and the autopilot's own log. Real numbers only; private repositories appear as a count.
 
 ## Activity, last 30 days
 
-`▅▂▃▄·▂·▅█▅▄▄▃▆▆▆▆▅▂·▅▃▅▄█▃▂▅▃·`
+`▂▃▄·▂·▅█▅▄▄▃▆▆▆▆▅▂·▅▃▅▄█▃▂▅▃▂·`
 
-**259** contributions on **26** of 30 days (commits, pull requests, issues and reviews; private contributions only when the profile shows them).
+**248** contributions on **26** of 30 days (commits, pull requests, issues and reviews; private contributions only when the profile shows them).
 
 ## Repositories
 
@@ -14,16 +14,16 @@ Generated 2026-12-02 by `scripts/showcase-metrics.mjs` from GitHub and the autop
 
 | Repository | Tier | Stars | Commits (30 d) | CI |
 |---|---|---|---|---|
-| [capitol-street-bets](https://github.com/bernhardbrugger/capitol-street-bets) | maintenance | 0 | 54 | passing |
+| [capitol-street-bets](https://github.com/bernhardbrugger/capitol-street-bets) | maintenance | 0 | 55 | passing |
 | [agora](https://github.com/bernhardbrugger/agora) | active | 0 | 53 | passing |
-| [what-reddit-is-buying](https://github.com/bernhardbrugger/what-reddit-is-buying) | maintenance | 0 | 38 | passing |
-| [vibe-coding-showcase](https://github.com/bernhardbrugger/vibe-coding-showcase) | active | 0 | 21 | passing |
+| [what-reddit-is-buying](https://github.com/bernhardbrugger/what-reddit-is-buying) | maintenance | 0 | 39 | passing |
+| [vibe-coding-showcase](https://github.com/bernhardbrugger/vibe-coding-showcase) | active | 0 | 22 | passing |
 | [shardkey](https://github.com/bernhardbrugger/shardkey) | maintenance | 0 | 18 | passing |
 | [rem-recombinator](https://github.com/bernhardbrugger/rem-recombinator) | maintenance | 0 | 17 | passing |
-| [welche-kalenderwoche-ist-heute](https://github.com/bernhardbrugger/welche-kalenderwoche-ist-heute) | maintenance | 0 | 15 | passing |
 | [stock-forensics](https://github.com/bernhardbrugger/stock-forensics) | maintenance | 0 | 15 | passing |
 | [claude-skill-data-transform](https://github.com/bernhardbrugger/claude-skill-data-transform) | active | 1 | 15 | passing |
-| [parlament-at-mcp](https://github.com/bernhardbrugger/parlament-at-mcp) | flagship | 0 | 13 | passing |
+| [welche-kalenderwoche-ist-heute](https://github.com/bernhardbrugger/welche-kalenderwoche-ist-heute) | maintenance | 0 | 13 | passing |
+| [parlament-at-mcp](https://github.com/bernhardbrugger/parlament-at-mcp) | flagship | 0 | 12 | passing |
 | [logo-to-svg](https://github.com/bernhardbrugger/logo-to-svg) | active | 0 | 12 | passing |
 | [awesome-ai-trading](https://github.com/bernhardbrugger/awesome-ai-trading) | maintenance | 2 | 11 | passing |
 | [bayesian-ab-testing](https://github.com/bernhardbrugger/bayesian-ab-testing) | maintenance | 0 | 10 | passing |
@@ -37,16 +37,16 @@ Generated 2026-12-02 by `scripts/showcase-metrics.mjs` from GitHub and the autop
 
 ## The autopilot itself
 
-Run-log entries in the last 30 days: 154.
+Run-log entries in the last 30 days: 142.
 
 | Kind of run | Entries |
 |---|---|
-| work | 68 |
-| interactive with the owner | 46 |
-| daily | 15 |
-| maintain | 10 |
+| work | 72 |
+| interactive with the owner | 30 |
+| daily | 16 |
 | other | 9 |
-| scout | 5 |
+| maintain | 8 |
+| scout | 6 |
 | review | 1 |
 
-Human-in-the-loop: 25 decisions closed, 58 waiting (every decision the agent may not take alone goes through an inbox the owner answers by ticking or replying).
+Human-in-the-loop: 25 decisions closed, 62 waiting (every decision the agent may not take alone goes through an inbox the owner answers by ticking or replying).
